@@ -1,0 +1,10 @@
+{
+  "name": "logger",
+  "dependencies": ["chalk@5"],
+  "files": [
+    {
+      "targetPath": "utils/logger.js",
+      "content": "import chalk from 'chalk';\n\nconst logger = {\n  info: (msg) => console.log(chalk.blue('[INFO]'), msg),\n  error: (msg) => console.log(chalk.red('[ERROR]'), msg)\n};\n\nexport default logger;"
+    }
+  ]
+}
